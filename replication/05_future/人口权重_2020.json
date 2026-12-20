@@ -1,0 +1,27 @@
+{
+  "source": "https://api.worldbank.org/v2/country/AUS;AUT;BEL;CAN;CHE;DNK;ESP;FIN;FRA;GBR;ITA;JPN;NLD;NOR;PRT;SWE;USA/indicator/SP.POP.TOTL?date=2020&format=json",
+  "year": 2020,
+  "iso3_overrides": {
+    "FRATNP": "FRA",
+    "GBR_NP": "GBR"
+  },
+  "population": {
+    "AUS": 25649248,
+    "AUT": 8916864,
+    "BEL": 11538604,
+    "CAN": 38028638,
+    "CHE": 8638167,
+    "DNK": 5831404,
+    "ESP": 47359424,
+    "FIN": 5529543,
+    "FRATNP": 67601110,
+    "GBR_NP": 66740000,
+    "ITA": 59438851,
+    "JPN": 126261000,
+    "NLD": 17441500,
+    "NOR": 5379475,
+    "PRT": 10297081,
+    "SWE": 10353442,
+    "USA": 331578104
+  }
+}

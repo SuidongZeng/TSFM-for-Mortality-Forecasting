@@ -1,0 +1,98 @@
+{
+  "model": "simpleNN",
+  "protocol": "simpleNN_2005_2019",
+  "output_schema": "annual_v2",
+  "population_codes": [
+    "AUS",
+    "AUT",
+    "BEL",
+    "CAN",
+    "CHE",
+    "DNK",
+    "ESP",
+    "FIN",
+    "FRATNP",
+    "GBR_NP",
+    "ITA",
+    "JPN",
+    "NLD",
+    "NOR",
+    "PRT",
+    "SWE",
+    "USA"
+  ],
+  "sex": [
+    "female",
+    "male"
+  ],
+  "ages": [
+    20,
+    100
+  ],
+  "history_start": 1950,
+  "train_targets": [
+    1953,
+    1989
+  ],
+  "validation": [
+    1990,
+    2004
+  ],
+  "forecast": [
+    2005,
+    2019
+  ],
+  "reference": 1952,
+  "scale": 80,
+  "seeds": [
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710
+  ],
+  "dropout": 0.4,
+  "quantiles": [
+    0.025,
+    0.25,
+    0.5,
+    0.75,
+    0.975
+  ],
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch": 32,
+  "max_epochs": 500,
+  "lr_floor": 1e-06,
+  "halve_after": 5,
+  "patience": 20,
+  "min_delta": 1e-06,
+  "selection": "17国等权 one-step composite loss",
+  "refit": "replay training only through 1989",
+  "population": {
+    "AUS": 1,
+    "AUT": 1,
+    "BEL": 1,
+    "CAN": 1,
+    "CHE": 1,
+    "DNK": 1,
+    "ESP": 1,
+    "FIN": 1,
+    "FRATNP": 1,
+    "GBR_NP": 1,
+    "ITA": 1,
+    "JPN": 1,
+    "NLD": 1,
+    "NOR": 1,
+    "PRT": 1,
+    "SWE": 1,
+    "USA": 1
+  },
+  "point": "analytical mean of mx, equiprobable members",
+  "distribution": "independent annual innovations, scrambled Sobol 2048 paths per member"
+}

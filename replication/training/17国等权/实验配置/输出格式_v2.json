@@ -1,0 +1,66 @@
+{
+  "version": "annual_v2",
+  "population_codes": [
+    "AUS",
+    "AUT",
+    "BEL",
+    "CAN",
+    "CHE",
+    "DNK",
+    "ESP",
+    "FIN",
+    "FRATNP",
+    "GBR_NP",
+    "ITA",
+    "JPN",
+    "NLD",
+    "NOR",
+    "PRT",
+    "SWE",
+    "USA"
+  ],
+  "sex": [
+    "female",
+    "male"
+  ],
+  "ages": [
+    20,
+    100
+  ],
+  "forecast": [
+    2005,
+    2019
+  ],
+  "file": "predictions.csv",
+  "required": [
+    "pop",
+    "sex",
+    "age",
+    "year",
+    "pred_mx"
+  ],
+  "optional_quantiles": [
+    "log_q10",
+    "log_q20",
+    "log_q30",
+    "log_q40",
+    "log_q50",
+    "log_q60",
+    "log_q70",
+    "log_q80",
+    "log_q90"
+  ],
+  "quantiles": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "point_scale": "mx",
+  "quantile_scale": "ln(mx)"
+}

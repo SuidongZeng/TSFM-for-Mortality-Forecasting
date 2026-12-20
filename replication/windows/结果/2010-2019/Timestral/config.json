@@ -1,0 +1,132 @@
+{
+  "case": "B",
+  "time_qv": [
+    4,
+    8
+  ],
+  "variate": [
+    4,
+    8
+  ],
+  "variate_axes": "qv",
+  "rank": 4,
+  "alpha": 8,
+  "condition": 248,
+  "seed": 42,
+  "weight_decay": 0.01,
+  "batch": 17,
+  "shuffle": "global",
+  "population": {
+    "AUS": 21691653,
+    "AUT": 8343323,
+    "BEL": 10796493,
+    "CAN": 33630069,
+    "CHE": 7743831,
+    "DNK": 5523095,
+    "ESP": 46362946,
+    "FIN": 5338871,
+    "FRATNP": 64706436,
+    "GBR_NP": 62276270,
+    "ITA": 59555454,
+    "JPN": 128047000,
+    "NLD": 16530388,
+    "NOR": 4828726,
+    "PRT": 10568247,
+    "SWE": 9298515,
+    "USA": 306771529
+  },
+  "population_codes": [
+    "AUS",
+    "AUT",
+    "BEL",
+    "CAN",
+    "CHE",
+    "DNK",
+    "ESP",
+    "FIN",
+    "FRATNP",
+    "GBR_NP",
+    "ITA",
+    "JPN",
+    "NLD",
+    "NOR",
+    "PRT",
+    "SWE",
+    "USA"
+  ],
+  "sex": [
+    "female",
+    "male"
+  ],
+  "ages": [
+    20,
+    100
+  ],
+  "loss": "mape_fraction + mean_log_pinball",
+  "train_origins": [
+    1969,
+    1974,
+    1979,
+    1984,
+    1989
+  ],
+  "validation": [
+    2000,
+    2009
+  ],
+  "refit_origins": [
+    1969,
+    1974,
+    1979,
+    1984,
+    1989,
+    1999
+  ],
+  "forecast": [
+    2010,
+    2019
+  ],
+  "epochs": 20,
+  "patience": 3,
+  "lr": [
+    0.0001,
+    1e-05
+  ],
+  "excluded_pops": [
+    "KOR",
+    "HRV",
+    "CHL",
+    "DEUTNP",
+    "HKG",
+    "ISR",
+    "SVN",
+    "GRC",
+    "TWN",
+    "DEUTE",
+    "DEUTW",
+    "NZL_MA",
+    "NZL_NM",
+    "NZL_NP",
+    "UKR",
+    "RUS",
+    "BLR",
+    "FRACNP",
+    "GBRCENW",
+    "GBRTENW",
+    "GBR_SCO",
+    "GBR_NIR",
+    "EST",
+    "ISL",
+    "LUX",
+    "LVA",
+    "BGR",
+    "CZE",
+    "HUN",
+    "IRL",
+    "LTU",
+    "POL",
+    "SVK"
+  ],
+  "torch_version": "2.9.1+cu130",
+  "history_start": 1960
+}
